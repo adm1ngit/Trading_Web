@@ -1,0 +1,8 @@
+{
+  "name": "exnesstrading-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "exnesstrading: statik sayt + Netlify Functions (Blobs) statistika",
+  "dependencies": { "@netlify/blobs": ">=8.1.0" },
+  "engines": { "node": ">=18" }
+}
